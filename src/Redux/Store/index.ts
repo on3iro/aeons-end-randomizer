@@ -97,6 +97,13 @@ export const MainReducer: LoopReducer<RootState, RootAction> = (
           Cmd.action(
             actions.Settings.Expansions.Treasures.selected.fetchFromDB()
           ),
+          Cmd.action(
+            actions.Settings.Expansions.Friends.selected.fetchFromDB()
+          ),
+          Cmd.action(actions.Settings.Expansions.Foes.selected.fetchFromDB()),
+          Cmd.action(
+            actions.Settings.Expansions.Banners.selected.fetchFromDB()
+          ),
           Cmd.action(actions.Settings.SupplySetups.fetchFromDB()),
           Cmd.action(actions.TurnOrder.Configuration.fetchFromDB()),
           Cmd.action(actions.Expeditions.Expeditions.fetchFromDB()),
