@@ -3,6 +3,7 @@ import { combineReducers } from 'redux-loop'
 import * as Expansions from './Expansions'
 import * as SupplySetups from './SupplySetups'
 import * as Accordions from './Accordions'
+import * as Backup from './Backup'
 
 export type State = {
   Expansions: Expansions.State
@@ -10,12 +11,17 @@ export type State = {
   Accordions: Accordions.State
 }
 
-export type Action = Expansions.Action | SupplySetups.Action | Accordions.Action
+export type Action =
+  | Expansions.Action
+  | SupplySetups.Action
+  | Accordions.Action
+  | Backup.Action
 
 export const actions = {
   Expansions: Expansions.actions,
   SupplySetups: SupplySetups.actions,
   Accordions: Accordions.actions,
+  Backup: Backup.actions,
 }
 
 export const selectors = {
